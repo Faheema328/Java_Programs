@@ -583,7 +583,7 @@ import java.util.*;
 
 
 //7.Finding Itinerary(sequence of stops) from tickets
-public class Hashing{
+    /* public class Hashing{
     static String getStart(HashMap<String,String> tick){
         HashMap<String,String> revHashMap=new HashMap<>();
         for(String key : tick.keySet()){
@@ -613,4 +613,6 @@ public class Hashing{
         }
         System.out.print(start);
     }
-}
+} */
+
+//LeetCode-->560

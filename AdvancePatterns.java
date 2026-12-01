@@ -3,7 +3,7 @@ import java.util.*;
 
 
 //1.Butterfly Pattern
-    /* public class Advance {
+    public class AdvancePatterns {
     public static void main(String[]args){
         Scanner sc=new Scanner(System.in);
         for(int i=1;i<=4;i++){//1st Half
@@ -32,7 +32,7 @@ import java.util.*;
             System.out.println();
         }
     }
-} */
+}
     
 
 //2.Solid Rhombus
